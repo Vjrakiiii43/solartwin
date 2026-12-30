@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #f8f6f0;
+  --color-forest: #14432a;
+  --color-forest-2: #1d5c3a;
+  --color-brand: #059669;
+  --color-lime-soft: #e6f5c9;
+  --color-lime: #b5e36b;
+  --color-ink: #1c2321;
+  --color-muted: #5b6460;
+  --color-line: #e6e2d6;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Manrope", "Inter", system-ui, sans-serif;
+}
+
+body { @apply bg-cream text-ink font-sans antialiased; }
+h1, h2, h3, h4 { @apply font-display; letter-spacing: -0.015em; }
+
+@utility card { @apply bg-white rounded-2xl border border-line shadow-[0_1px_2px_rgba(20,40,30,0.04)]; }
+@utility input { @apply w-full rounded-lg border border-line bg-white px-3 py-2 text-sm outline-none transition focus:border-brand focus:ring-2 focus:ring-brand/15; }
+@utility btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold transition disabled:opacity-50 disabled:cursor-not-allowed; }
+@utility btn-primary { @apply btn bg-forest text-white hover:bg-forest-2; }
+@utility btn-ghost { @apply btn border border-line bg-white text-ink hover:bg-cream; }
+@utility label { @apply mb-1 block text-xs font-medium text-muted; }
+input[type=range] { accent-color: var(--color-brand); }
